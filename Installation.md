@@ -1,7 +1,7 @@
 ## Installing SphereOS
 It is not recommended to use real hardware, so this tutorial will show how to install it in a virtual machine.
 ### Step 1. Install VMware
-First, you will need to install either version VMware:
+First, you will need to install either version of VMware:
 - [VMware Player (free)](https://www.vmware.com/products/workstation-player.html)
 - [VMware Workstation (paid)](https://www.vmware.com/products/workstation-player.html)
 ### Step 2. Download files
