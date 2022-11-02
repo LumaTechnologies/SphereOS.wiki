@@ -3,7 +3,7 @@ It is not recommended to use real hardware, so this tutorial will show how to in
 ### Step 1. Install VMware
 First, you will need to install either version of VMware:
 - [VMware Player (free)](https://www.vmware.com/products/workstation-player.html)
-- [VMware Workstation (paid)](https://www.vmware.com/products/workstation-player.html)
+- [VMware Workstation (paid)](https://www.vmware.com/products/workstation-pro.html)
 ### Step 2. Download files
 Download the [ISO file](https://github.com/Jspa2/SphereOS/releases/download/latest/SphereOS.iso) from the [releases page](https://github.com/Jspa2/SphereOS/releases/latest).
 
