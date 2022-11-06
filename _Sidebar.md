@@ -1,2 +1,1 @@
 ![SphereOS logo](https://raw.githubusercontent.com/Jspa2/SphereOS/master/Art/logo_light.png#gh-dark-mode-only)
-![SphereOS logo](https://raw.githubusercontent.com/Jspa2/SphereOS/master/Art/logo_dark.png#gh-light-mode-only)
