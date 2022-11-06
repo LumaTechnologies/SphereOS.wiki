@@ -3,8 +3,6 @@ This is a complete list of SphereOS commands.
 ## Console
 about - Show information about SphereOS.
 
-broadcast &lt;message&gt; - Broadcast a message to all users.
-
 clear - Clear the screen.
 
 help - Show a list of commands.
@@ -40,6 +38,8 @@ date - Show the current date and time.
 adduser &lt;username&gt; - Add a new user. _(Admin only)_
 
 admin &lt;true/false&gt; &lt;username&gt; - Set or remove a user as an admin. _(Admin only)_
+
+broadcast &lt;message&gt; - Broadcast a message to all users. _(Admin only)
 
 deluser &lt;username&gt; - Delete a user. _(Admin only)_
 
