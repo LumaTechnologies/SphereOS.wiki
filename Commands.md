@@ -39,7 +39,7 @@ adduser &lt;username&gt; - Add a new user. _(Admin only)_
 
 admin &lt;true/false&gt; &lt;username&gt; - Set or remove a user as an admin. _(Admin only)_
 
-broadcast &lt;message&gt; - Broadcast a message to all users. _(Admin only)
+broadcast &lt;message&gt; - Broadcast a message to all users. _(Admin only)_
 
 deluser &lt;username&gt; - Delete a user. _(Admin only)_
 
