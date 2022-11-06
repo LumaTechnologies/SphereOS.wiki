@@ -19,4 +19,6 @@ Once you've created your VM, head to its settings. **(Edit virtual machine setti
 Remove the existing hard drive, as SphereOS can't use it. Then, add a new Hard Disk, and choose the disk image you downloaded, **Filesystem.vmdk**.
 
 ### Step 4. Start SphereOS!
-Power on the virtual machine and get going!
+Power on the virtual machine and get going! 
+
+The default username is **admin**, and the password is **password**.
