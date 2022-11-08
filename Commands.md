@@ -7,6 +7,8 @@ clear - Clear the screen.
 
 help - Show a list of commands.
 
+logs - Show recent log messages. _(Admin only)
+
 sysinfo - Show system information.
 ## Files
 cat &lt;file&gt; - Read a file.
@@ -26,6 +28,8 @@ paint - Paint an image.
 cloudchat - Start CloudChat!
 
 resolve &lt;domain&gt; - Find the IP of a domain.
+
+ping &lt;ip&gt; - Ping an IP address.
 ## Power
 reboot - Reboot your PC.
 
