@@ -7,7 +7,7 @@ clear - Clear the screen.
 
 help - Show a list of commands.
 
-logs - Show recent log messages. _(Admin only)
+logs - Show recent log messages. _(Admin only)_
 
 sysinfo - Show system information.
 ## Files
