@@ -27,9 +27,9 @@ paint - Paint an image.
 ## Network
 cloudchat - Start CloudChat!
 
-resolve &lt;domain&gt; - Find the IP of a domain.
-
 ping &lt;ip&gt; - Ping an IP address.
+
+resolve &lt;domain&gt; - Find the IP of a domain.
 ## Power
 reboot - Reboot your PC.
 
