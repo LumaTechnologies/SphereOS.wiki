@@ -196,7 +196,7 @@ RiverScript provides a standard library with useful functions for mathematics, t
 #### typeof(object)
 - **Description:** Returns the type of an object.
 - **Returns:** string _('function', 'boolean', 'null', 'number', 'range', 'string', or 'object')_
-### Built-inariables
+### Built-in variables
 #### _ENV
 - **Description:** The environment that RiverScript is running on.
 - **Value:** string _("RiverScript (SphereOS)" , or "RiverScript")_
