@@ -79,6 +79,7 @@ def myfunc(text) {
     print(text)
 }
 myfunc("Hello World!")
+```
 Functions can also have multiple arguments:
 ```python
 def printsum(a, b) {
