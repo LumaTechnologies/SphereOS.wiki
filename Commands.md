@@ -9,6 +9,10 @@ help - Show a list of commands.
 
 logs - Show recent log messages. _(Admin only)_
 
+lsproc - List all processes.
+
+rs [file] - Run a script or the RiverScript REPL.
+
 sysinfo - Show system information.
 ## Files
 cat &lt;file&gt; - Read a file.
@@ -23,7 +27,13 @@ fsinfo - Show volume information.
 
 ls - List files and directories.
 
+mkdir &lt;name&gt; - Create a directory.
+
+mkhome &lt;username&gt; - Create a home directory for a user. _(Admin only)_
+
 paint - Paint an image.
+
+rmdir &lt;name&gt; - Delete a directory.
 ## Network
 cloudchat - Start CloudChat!
 
