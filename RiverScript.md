@@ -170,7 +170,7 @@ print("Hello world!" + str(123))
 # Standard library
 RiverScript provides a standard library with useful functions for mathematics, type conversion, I/O, and more.
 ### I/O
-#### read(string)
+#### print(string)
 - **Description:** Prints the provided string to the console.
 - **Returns:** _null_
 #### read()
