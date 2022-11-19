@@ -79,6 +79,12 @@ def myfunc(text) {
     print(text)
 }
 myfunc("Hello World!")
+Functions can also have multiple arguments:
+```python
+def printsum(a, b) {
+    print(a + b)
+}
+printsum(1, 2)
 ```
 ### Booleans
 RiverScript supports booleans and boolean logic:
