@@ -5,3 +5,6 @@
 - [RiverScript Documentation](https://github.com/Jspa2/SphereOS/wiki/RiverScript)
 ### Support
 If you need support, [open a discussion](https://github.com/Jspa2/SphereOS/discussions).
+### Security
+- [Security Policy](https://github.com/Jspa2/SphereOS/blob/master/SECURITY.md)
+- [Security Advisories](https://github.com/Jspa2/SphereOS/security/advisories)
