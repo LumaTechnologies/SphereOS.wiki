@@ -2,3 +2,4 @@
 - [Installation](https://github.com/Jspa2/SphereOS/wiki/Installation)
 - [Hardware Requirements](https://github.com/Jspa2/SphereOS/wiki/Hardware-Requirements)
 - [Commands](https://github.com/Jspa2/SphereOS/wiki/Commands)
+- [RiverScript Documentation](https://github.com/Jspa2/SphereOS/wiki/RiverScript)
