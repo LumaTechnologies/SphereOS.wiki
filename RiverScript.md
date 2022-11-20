@@ -64,6 +64,7 @@ while (true) {
     print("Hello World!")
 }
 ```
+A while loop runs continously, provided its condition (in parentheses) is truthy.
 This program prints "Hello World" endlessly, because the condition in the while loop is `true`.
 ### Functions
 You can declare functions with the `def` keyword, and call them with their name followed by parentheses.
