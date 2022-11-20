@@ -19,7 +19,7 @@ Alternatively, you can also use the Text Editor _(command: `edit <file>`)_, and 
 You should save RiverScript script files with the `.rs` file extension.
 # Syntax
 ### Printing
-You can print strings or numbers:
+You can print any object with the `print` function:
 ```python
 print("Hello World!")
 print(123)
@@ -29,7 +29,7 @@ Variables are declared and assigned with simple syntax:
 ```python
 x = 123
 ```
-You can access them with just their name:
+And can be accessed with just their name:
 ```python
 print(x)
 ```
