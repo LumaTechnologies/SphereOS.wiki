@@ -24,12 +24,6 @@ You can print strings or numbers:
 print("Hello World!")
 print(123)
 ```
-### Reading input
-You can read input from the user with the `read` function:
-```python
-input = read()
-print(input)
-```
 ### Variables
 Variables are declared and assigned with simple syntax:
 ```python
@@ -38,6 +32,12 @@ x = 123
 You can access them with just their name:
 ```python
 print(x)
+```
+### Reading input
+You can read input from the user with the `read` function:
+```python
+input = read()
+print(input)
 ```
 ### For-loops
 ```python
