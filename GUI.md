@@ -1,0 +1,33 @@
+# SphereOS GUI
+SphereOS now has a GUI which you can use by selecting 'Graphical' once prompted on boot.
+
+# Taskbar
+The taskbar is a black bar displayed along the top of the screen. In the middle (or left) is the start button, which you can click to open the start menu. At the right of the taskbar is a clock, which displays the current time.
+
+# Start Menu
+The start menu displays a list of apps. You can click the icons of the apps to open them. They will open in a new window, which can be closed (by clicking the red 'X' in the title bar), moved (by dragging the title bar), and, if the app allows it, maximised by clicking the blue square in the title bar.
+
+At the bottom of the start menu are 'Shutdown' and 'Reboot' buttons. You can click the 'Shutdown' button to shut down your computer and click 'Reboot' to reboot your computer.
+
+As a faster way of getting to the start menu, you can press either the left or right Windows key (super key).
+
+To close the start menu, simply click the start button again or open an app.
+
+## Apps
+# ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Info.bmp) Info
+Displays the OS version and your system memory in MB.
+
+# ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Settings.bmp) Settings
+Allows you to change system settings. You can select a settings category by clicking a list item at the left of the window.
+
+# ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Clock.bmp) Clock
+Displays the current time and an analogue clock.
+
+# ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Tasks.bmp) Tasks
+Shows a list of all processes on the system and allows you to end them.
+
+# ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Calculator.bmp) Calculator
+Calculates long integers. The result of your calculations is displayed at the top of the window.
+
+# ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Notepad.bmp) Notepad
+A basic text editor. You can navigate your cursor with the arrow keys or by clicking where you want to move it.
