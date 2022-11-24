@@ -38,4 +38,6 @@ You have likely run out of memory. Increase the amount of memory allocated to yo
 ## I see a black screen or an error when I start the GUI.
 Ensure that your VM meets the [hardware requirements.](https://github.com/Jspa2/SphereOS/wiki/Hardware-Requirements)
 
+---
+
 If you need extra help, please [open a discussion.](https://github.com/Jspa2/SphereOS/discussions/new)
