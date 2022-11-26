@@ -32,6 +32,18 @@ Calculates long integers. The result of your calculations is displayed at the to
 ## ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Notepad.bmp) Notepad
 A basic text editor. You can navigate your cursor with the arrow keys or by clicking where you want to move it.
 
+## ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Calendar.bmp) Calendar
+A basic calendar. You can use the up and down arrow buttons to go to the previous and next months.
+
+## ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Files.bmp) Files
+Allows you to browse the files on your hard drive. Double click on a directory to enter it, and double click on a file to open it.
+
+You can go up one level to the containing folder by pressing the up arrow button.
+
+The full path of the current folder is displayed at the top. You can click it and type in a new path to navigate to a specific folder.
+
+On the left are shortcuts to useful folders, such as the hard drive root and the users folder.
+
 # Troubleshooting
 ## The OS has frozen.
 You have likely run out of memory. Increase the amount of memory allocated to your VM or reboot.
