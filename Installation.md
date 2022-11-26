@@ -23,4 +23,4 @@ Change the memory of the VM. If you are using the GUI, the recommended value is 
 ### Step 4. Start SphereOS!
 Power on the virtual machine and get going! 
 
-The default username is **admin**, and the password is **password**.
+If you are using the console, the default username is **admin**, and the password is **password**.
