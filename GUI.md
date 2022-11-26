@@ -2,7 +2,9 @@
 SphereOS now has a GUI which you can use by selecting 'Graphical' once prompted on boot.
 
 # Taskbar
-The taskbar is a black bar displayed along the top of the screen. In the middle (or left) is the start button, which you can click to open the start menu. At the right of the taskbar is a clock, which displays the current time.
+The taskbar is a black bar displayed along the top of the screen. In the middle (or left) is the start button, which you can click to open the start menu.
+
+At the right of the taskbar is a clock, which displays the current time. You can click it to open a mini calendar. Click the time again to close it.
 
 # Start Menu
 The start menu displays a list of apps. You can click the icons of the apps to open them. They will open in a new window, which can be closed (by clicking the red 'X' in the title bar), moved (by dragging the title bar), and, if the app allows it, maximised by clicking the blue square in the title bar. A maximised window can be restored to its original location and size by pressing the restore button, which is the blue button with two squares in the title bar. 
