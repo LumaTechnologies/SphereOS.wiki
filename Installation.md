@@ -18,6 +18,8 @@ Once you've created your VM, head to its settings. **(Edit virtual machine setti
 
 Remove the existing hard drive, as SphereOS can't use it. Then, add a new Hard Disk, and choose the disk image you downloaded, **Filesystem.vmdk**.
 
+Change the memory of the VM. If you are using the GUI, the recommended value is 2 GB. Otherwise, the recommended value is 128 MB. See [Hardware Requirements.](https://github.com/Jspa2/SphereOS/wiki/Hardware-Requirements)
+
 ### Step 4. Start SphereOS!
 Power on the virtual machine and get going! 
 
