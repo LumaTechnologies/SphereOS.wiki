@@ -1,11 +1,11 @@
 ## Welcome to the SphereOS wiki!
-- [Installation](https://github.com/Jspa2/SphereOS/wiki/Installation)
-- [Hardware Requirements](https://github.com/Jspa2/SphereOS/wiki/Hardware-Requirements)
-- [Commands](https://github.com/Jspa2/SphereOS/wiki/Commands)
-- [GUI](https://github.com/Jspa2/SphereOS/wiki/GUI)
-- [RiverScript Documentation](https://github.com/Jspa2/SphereOS/wiki/RiverScript)
+- [Installation](https://github.com/Project-Sphere/SphereOS/wiki/Installation)
+- [Hardware Requirements](https://github.com/Project-Sphere/SphereOS/wiki/Hardware-Requirements)
+- [Commands](https://github.com/Project-Sphere/SphereOS/wiki/Commands)
+- [GUI](https://github.com/Project-Sphere/SphereOS/wiki/GUI)
+- [RiverScript Documentation](https://github.com/Project-Sphere/SphereOS/wiki/RiverScript)
 ### Support
-If you need support, [open a discussion](https://github.com/Jspa2/SphereOS/discussions/new).
+If you need support, [open a discussion](https://github.com/Project-Sphere/SphereOS/discussions/new).
 ### Security
-- [Security Policy](https://github.com/Jspa2/SphereOS/blob/master/SECURITY.md)
-- [Security Advisories](https://github.com/Jspa2/SphereOS/security/advisories)
+- [Security Policy](https://github.com/Project-Sphere/SphereOS/blob/master/SECURITY.md)
+- [Security Advisories](https://github.com/Project-Sphere/SphereOS/security/advisories)
