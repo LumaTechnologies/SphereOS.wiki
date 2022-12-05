@@ -34,6 +34,8 @@ mkhome &lt;username&gt; - Create a home directory for a user. _(Admin only)_
 paint - Paint an image.
 
 rmdir &lt;name&gt; - Delete a directory.
+## Games
+hangman - The classic guessing game.
 ## Network
 cloudchat - Start CloudChat!
 
