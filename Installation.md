@@ -8,7 +8,10 @@ To begin, you will need to install either version of VMware:
 
 [VMware Workstation (paid)](https://www.vmware.com/products/workstation-pro.html)
 ## Step 2. Download files
-Next, you will need to download the necessary files for installing SphereOS. This includes the [ISO file](https://github.com/Jspa2/SphereOS/releases/download/latest/SphereOS.iso) from the [releases page](https://github.com/Jspa2/SphereOS/releases/latest) and the [disk image.](https://github.com/CosmosOS/Cosmos/blob/master/Build/VMWare/Workstation/Filesystem.vmdk?raw=true)
+Next, you will need to download the necessary files for installing SphereOS.
+
+- The ISO file, which can be downloaded from the [releases page](https://github.com/Jspa2/SphereOS/releases/latest)
+- The [disk image](https://github.com/CosmosOS/Cosmos/blob/master/Build/VMWare/Workstation/Filesystem.vmdk?raw=true)
 
 ## Step 3. Set up the Virtual Machine
 To set up your virtual machine, follow these steps:
