@@ -14,7 +14,7 @@ Note that to create applications for SphereOS, you must work directly on the sou
 ## Understanding Windows
 Windows are the foundation of graphical applications on SphereOS. A window is a rectangular area on the screen that can be used to display graphical content and interact with the user. Windows have a location and size on the screen, and they provide a back buffer where graphical content can be drawn and stored before it is displayed on the screen.
 
-Contrary to what you might expect, all GUI controls on SphereOS are implemented as windows. This means that even a simple dialogue box is actually made up of multiple windows, each with its own location and size on the screen. For example, a dialogue box might be made up of a main window for the box itself, and child window for the title bar at the top.
+Contrary to what you might expect, all GUI controls on SphereOS are implemented as windows. This means that even a simple dialogue box is actually made up of multiple windows, each with its own location and size on the screen. For example, a dialogue box might be made up of a main window for the box itself, a child window for the title bar at the top, and a child window for the OK button.
 
 Using windows as the building blocks for graphical applications allows for a high degree of flexibility and customization. It also makes it possible to create complex user interfaces with a hierarchical structure, where windows can be nested inside other windows to create parent-child relationships.
 # Processes
