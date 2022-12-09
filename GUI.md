@@ -7,7 +7,7 @@ The taskbar is a black bar displayed along the top of the screen. In the middle 
 At the right of the taskbar is a clock, which displays the current time. You can click it to open a mini calendar. Click the time again to close it.
 
 # Start Menu
-The start menu displays a list of apps. You can click the icons of the apps to open them. They will open in a new window, which can be closed (by clicking the red 'X' in the title bar), moved (by dragging the title bar), and, if the app allows it, maximised by clicking the blue square in the title bar. A maximised window can be restored to its original location and size by pressing the restore button, which is the blue button with two squares in the title bar. 
+The start menu displays a list of apps that you can open by clicking their icons. These apps will open in a new window that you can interact with in various ways. You can close the window by clicking the 'X' in the title bar, move it by dragging the title bar, and, if the app allows it, maximise the window by clicking the rectangle button in the title bar. If a window is maximized, you can restore it to its original location and size by clicking the restore button (the button with two squares) in the title bar.
 
 At the bottom of the start menu are 'Shut down' and 'Reboot' buttons. You can click the 'Shut down' button to shut down your computer and click 'Reboot' to reboot your computer.
 
