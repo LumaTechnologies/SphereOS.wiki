@@ -10,7 +10,7 @@ To begin, you will need to install either version of VMware:
 ## Step 2. Download files
 Next, you will need to download the necessary files for installing SphereOS.
 
-- The ISO file, which can be downloaded from the [releases page](https://github.com/Jspa2/SphereOS/releases/latest)
+- The ISO file, which can be downloaded from the [release page](https://github.com/Jspa2/SphereOS/releases/latest)
 - The [disk image](https://github.com/CosmosOS/Cosmos/blob/master/Build/VMWare/Workstation/Filesystem.vmdk?raw=true)
 
 ## Step 3. Set up the Virtual Machine
