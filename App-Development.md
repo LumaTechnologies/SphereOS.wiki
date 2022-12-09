@@ -31,7 +31,7 @@ namespace SphereOS.Gui.Apps
     // Define a new class called MyApp that extends the Process class
     internal class MyApp : Process
     {
-        // Define the constructor for the ExampleProcess class
+        // Define the constructor for the MyApp class
         internal MyApp() : base("MyApp", ProcessType.Application) { }
 
         // Override the Start method of the Process class
