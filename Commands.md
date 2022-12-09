@@ -1,6 +1,6 @@
 # Commands
 This is a complete list of SphereOS commands.
-## Console
+## General
 about - Show information about SphereOS.
 
 clear - Clear the screen.
@@ -14,6 +14,8 @@ lsproc - List all processes.
 rs [file] - Run a script or the RiverScript REPL.
 
 sysinfo - Show system information.
+
+wd - Print the working directory.
 ## Files
 cat &lt;file&gt; - Read a file.
 
@@ -64,3 +66,5 @@ lock - Lock your PC.
 logout - Log out of SphereOS.
 
 lsuser - List all users on the system.
+
+pass - Change your password.
