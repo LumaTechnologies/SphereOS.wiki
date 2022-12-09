@@ -1,16 +1,16 @@
 > **Note:** This page is a work-in-progress.
 # App Development
 ## Introduction
-This guide will teach you how to develop graphical applications for SphereOS; explaining windows, processes, and a sample application to help get you up and running. This assumes existing knowledge of the C# programming language and of Cosmos.
+In this guide, we will provide an overview of how to develop graphical applications for SphereOS. We will cover the fundamentals of windows, processes, and provide a sample application to help you get started. This guide is intended for those who already have a basic understanding of the C# programming language and Cosmos. By the end of this guide, you should have a solid foundation for creating your own graphical applications on SphereOS.
 
 ## Development Environment
-To get started, you will first need to clone the SphereOS repository from GitHub using the following command:
+To begin developing graphical applications for SphereOS, you will first need to clone the SphereOS repository from GitHub. This can be done using the following command:
 ```
 git clone https://github.com/Project-Sphere/SphereOS
 ```
-This will download the source code of the SphereOS operating system to your computer. Next, open the downloaded repository in Visual Studio 2022. This will allow you to edit and build the source code of the operating system.
+This will download the source code of the SphereOS operating system to your local machine.
 
-Note that to create applications for SphereOS, you must work directly on the source code of the operating system itself. At the moment, there is no support for creating portable executables for SphereOS.
+Next, open the downloaded repository in Visual Studio 2022. This will allow you to edit and build the source code of the operating system. It is important to note that to create applications for SphereOS, you must work directly on the source code of the operating system itself. At this time, there is no support for creating standalone executables that can be run on SphereOS.
 ## Understanding Windows
 Windows are the foundation of graphical applications on SphereOS. A window is a rectangular area on the screen that can be used to display graphical content and interact with the user. Windows have a location and size on the screen, and they provide a back buffer where graphical content can be drawn and stored before it is displayed on the screen.
 
@@ -60,23 +60,12 @@ namespace SphereOS.Gui.Apps
 ```
 
 The Process class has several parameters that define information about the process, such as its name and whether it is an application or a service. These parameters are used by the ProcessManager to identify and manage your process.
-## Creating Your App
-To create an application for SphereOS, you will need to register it with the AppManager. This is done by adding a line of code to the LoadAllApps method in the Gui/AppManager.cs file. This method is called when the GUI starts up, and it is responsible for registering all the available applications.
-```csharp
-// Register a new application called 'MyApp' with the AppManager
-RegisterApp(new App("MyApp", () => { return new MyApp(); }, Icons.Icon_Default, Color.FromArgb(0, 161, 255)));
-```
-This line of code uses the RegisterApp method to register a new application with the AppManager. The RegisterApp method takes an instance of the App class as an argument, which specifies the details of the application to be registered.
-
-The App class takes several arguments in its constructor: a string representing the name of the application, a delegate that returns an instance of the Process subclass that implements the application, a Bitmap representing the icon to be used for the application, and a Color object representing the theme colour of the application.
-
-In this case, the App constructor is called with the following arguments:
-
-- The name of the application is 'MyApp'.
-- The delegate returns a new instance of the MyApp class, which is the Process subclass that implements the application.
-- The icon for the application is specified by the Icons.Icon_Default Bitmap, which represents the default application icon.
-- The theme colour of the application window is specified by the Color.FromArgb(0, 161, 255) method, which creates a colour with red, green, and blue values of 0, 161, and 255, respectively.
 ## Sample Application
+This code creates a simple graphical application that displays a window with the text "Hello World!" and a button labeled "OK". When the button is clicked, the window is removed from the screen. The application uses the AppWindow and Button classes from the SphereOS.Gui.UILib namespace to create the user interface, and it uses the WindowManager class from the SphereOS.Core namespace to manage the windows on the screen. The MyApp class extends the Process class from the SphereOS.Core namespace, and it overrides the Start and Run methods to define the behavior of the application.
+
+Overall, this code provides a complete implementation of a simple graphical application that can be run on SphereOS. It creates a window, draws text and graphics to the window, and handles user input through a button.
+
+You can use this as a template for your app.
 ```csharp
 using SphereOS.Core; // Import the SphereOS Core namespace
 using SphereOS.Gui.UILib; // Import the SphereOS GUI library namespace
@@ -151,6 +140,19 @@ namespace SphereOS.Gui.Apps
 }
 
 ```
-This code creates a simple graphical application that displays a window with the text "Hello World!" and a button labeled "OK". When the button is clicked, the window is removed from the screen. The application uses the AppWindow and Button classes from the SphereOS.Gui.UILib namespace to create the user interface, and it uses the WindowManager class from the SphereOS.Core namespace to manage the windows on the screen. The MyApp class extends the Process class from the SphereOS.Core namespace, and it overrides the Start and Run methods to define the behavior of the application.
+## Registering Your App
+To finish creating your application, you will need to register it with the AppManager. This is done by adding a line of code to the LoadAllApps method in the `Gui/AppManager.cs` file. This method is called when the GUI starts up, and it is responsible for registering all the available applications.
+```csharp
+// Register a new application called 'MyApp' with the AppManager
+RegisterApp(new App("MyApp", () => { return new MyApp(); }, Icons.Icon_Default, Color.FromArgb(0, 161, 255)));
+```
+This line of code uses the RegisterApp method to register a new application with the AppManager. The RegisterApp method takes an instance of the App class as an argument, which specifies the details of the application to be registered.
 
-Overall, this code provides a complete implementation of a simple graphical application that can be run on SphereOS. It creates a window, draws text and graphics to the window, and handles user input through a button.
+The App class takes several arguments in its constructor: a string representing the name of the application, a delegate that returns an instance of the Process subclass that implements the application, a Bitmap representing the icon to be used for the application, and a Color object representing the theme colour of the application.
+
+In this case, the App constructor is called with the following arguments:
+
+- The name of the application is 'MyApp'.
+- The delegate returns a new instance of the MyApp class, which is the Process subclass that implements the application.
+- The icon for the application is specified by the Icons.Icon_Default Bitmap, which represents the default application icon.
+- The theme colour of the application window is specified by the Color.FromArgb(0, 161, 255) method, which creates a colour with red, green, and blue values of 0, 161, and 255, respectively.
