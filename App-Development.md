@@ -1,3 +1,4 @@
+> **Note:** This page is a work-in-progress.
 # App Development
 ## Introduction
 This guide will teach you how to develop graphical applications for SphereOS; explaining windows, processes, and a sample application to help get you up and running. This assumes existing knowledge of the C# programming language and of Cosmos.
