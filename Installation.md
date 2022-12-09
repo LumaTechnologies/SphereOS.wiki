@@ -24,6 +24,5 @@ To set up your virtual machine, follow these steps:
 Now that your virtual machine is set up, you can power it on and start using SphereOS!
 
 The default login credentials are:
-
-Username: admin
-Password: password
+- Username: admin
+- Password: password
