@@ -1,5 +1,5 @@
 # RiverScript
-RiverScript is an interpreted scripting language available on SphereOS, with syntax similar to C and Python.
+RiverScript is an interpreted scripting language that is available on SphereOS. Its syntax is similar to that of the C and Python programming languages.
 
 ![RiverScript REPL](https://raw.githubusercontent.com/Jspa2/SphereOS/master/Art/screenshot_4.png)
 # Features
