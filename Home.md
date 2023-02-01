@@ -10,5 +10,5 @@
 If you need support, [open a discussion](https://github.com/Project-Sphere/SphereOS/discussions/new) to get help from the community.
 
 # Security
-- 🔒 [Security Policy](https://github.com/Project-Sphere/SphereOS/blob/master/SECURITY.md) - Read about the security measures in place
+- 🔒 [Security Policy](https://github.com/Project-Sphere/SphereOS/blob/master/SECURITY.md) - Read about which SphereOS versions are in support
 - 🚨 [Security Advisories](https://github.com/Project-Sphere/SphereOS/security/advisories) - Stay informed about any security vulnerabilities
