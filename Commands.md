@@ -13,6 +13,10 @@ echo [text] - Print to the console.
 
 help - Show a list of commands.
 
+hist - View your command history.
+
+histc - Clear the shell's command history.
+
 license - View software licences.
 
 logs - Show recent log messages. _(Admin only)_
