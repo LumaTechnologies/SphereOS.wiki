@@ -1,5 +1,13 @@
 # Commands
-This is a complete list of SphereOS commands.
+This is a complete list of SphereOS commands. You must enter console mode to run them, which you can do by choosing 'Console' when prompted during startup.
+
+Commands can be chained together in the shell with the `&&` operator.
+
+Example:
+```sh
+echo Hello && echo world
+```
+The second command will run after the first. Note that if any in the chain fails, all following commands will be cancelled.
 ## General
 about - Show information about SphereOS.
 
@@ -39,7 +47,7 @@ audit &lt;path&gt; - List who can access a path.
 
 cat &lt;file&gt; - Read a file.
 
-cd &lt;dir&gt; - Change the working directory.
+cd &lt;dir&gt; - Change the working directory. _(Tip: Run `cd -` to go to the previous directory.)_
 
 cp &lt;src&gt; &lt;dest&gt; - Copy a file.
 
