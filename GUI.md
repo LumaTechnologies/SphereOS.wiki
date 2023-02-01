@@ -44,7 +44,14 @@ The Calendar app provides a basic calendar that you can use to view dates and we
 ## ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Files.bmp) Files
 The Files app allows you to explore and navigate the files and directories on your hard drive. You can enter a directory by double-clicking on it, and you can open a file by double-clicking on it. The left side of the app window displays a list of shortcuts to common locations, such as your home directory. To move up a directory, click the up arrow icon in the top left corner of the app window.
 
-The Files app displays the full path of the current directory at the top of the app window. You can click on the path and type in a new location to navigate to a specific location.
+## ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/Logs.bmp) Logs
+The Logs app shows a list of system log events. It will automatically update when new log events are emitted.
+
+## ![App icon](https://raw.githubusercontent.com/Jspa2/SphereOS/master/SphereOS/Gui/Resources/AppIcons/DemoLauncher.bmp) Demos
+The Demos app is a launcher for demos. The currently available demos:
+- Starfield: A 3D animation of a starfield.
+- Mandelbrot: Renders a Mandelbrot set.
+
 # Troubleshooting
 ## The OS has frozen.
 If your OS has frozen, it is likely that you have run out of memory. You can try increasing the amount of memory allocated to your virtual machine (VM) or rebooting the VM to free up memory.
