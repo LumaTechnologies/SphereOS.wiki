@@ -1,5 +1,5 @@
 # Welcome to the SphereOS wiki!
-- 📑 [Installation](https://github.com/Project-Sphere/SphereOS/wiki/Installation) - Learn how to install SphereOS on your machine
+- 📑 [Installation](https://github.com/Project-Sphere/SphereOS/wiki/Installation) - Learn how to install SphereOS on a virtual machine
 - 💻 [Hardware Requirements](https://github.com/Project-Sphere/SphereOS/wiki/Hardware-Requirements) - Check the minimum hardware requirements
 - 📜 [Commands](https://github.com/Project-Sphere/SphereOS/wiki/Commands) - View a list of commands for navigating and using the OS
 - 🖥 [GUI](https://github.com/Project-Sphere/SphereOS/wiki/GUI) - Learn about the graphical user interface
