@@ -7,7 +7,7 @@ Example:
 ```sh
 echo Hello && echo world
 ```
-The second command will run after the first. Note that if any in the chain fails, all following commands will be cancelled.
+The second command will run after the first. Note that if any command in the chain fails, all following commands will be cancelled.
 ## General
 about - Show information about SphereOS.
 
