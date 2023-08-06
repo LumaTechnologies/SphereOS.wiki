@@ -16,4 +16,4 @@
 - OS: Windows 10 or newer, or Linux
 - RAM: 8 GB
 - Disk: HDD (preferably SSD), at least 1 GB free space
-- Software: .NET 5, Cosmos Dev Kit
+- Software: .NET 6 SDK, Cosmos Dev Kit
