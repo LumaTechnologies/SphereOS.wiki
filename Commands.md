@@ -19,6 +19,8 @@ crash - Forcefully trigger a crash.
 
 echo [text] - Print to the console.
 
+gui - Start the GUI.
+
 help - Show a list of commands.
 
 hist - View your command history.
